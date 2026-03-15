@@ -1,0 +1,53 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar Styles */
+#navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  background-color: transparent; /* Initial state */
+  transition: all 0.4s ease-in-out;
+  z-index: 1000;
+}
+
+/* Navbar Style on Scroll (Added via JS) */
+#navbar.scrolled {
+  background-color: #2d3436;
+  padding: 10px 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+/* Menu Items */
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+/* Hover Interactivity */
+.nav-links li a:hover {
+  color: #00cec9;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+}
+
+/* Just to make the page scrollable */
+.hero { height: 100vh; background: linear-gradient(45deg, #6c5ce7, #a29bfe); display: flex; align-items: center; justify-content: center; color: white; }
+.content { height: 100vh; background: #f1f2f6; }
